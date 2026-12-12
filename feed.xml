@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+<channel>
+<title>Weekly Shoulder Literature</title>
+<link>https://hroutman.github.io/tutor-shoulder-podcast</link><language>en-us</language>
+<description>A weekly two-host walk through the past week of the shoulder surgery literature, plus AI and predictive analytics in orthopedics. Generated automatically from PubMed.</description>
+<itunes:author>Howard D. Routman, DO</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+<itunes:owner><itunes:name>Howard D. Routman, DO</itunes:name><itunes:email>hdr@floridashoulder.com</itunes:email></itunes:owner>
+<itunes:image href="https://hroutman.github.io/tutor-shoulder-podcast/cover.png"/>
+<itunes:category text="Science"><itunes:category text="Medicine"/></itunes:category>
+<item>
+<title>Shoulder Literature - 2026-12-12</title>
+<pubDate>Sat, 12 Dec 2026 08:00:00 +0000</pubDate>
+<guid isPermaLink="false">2026-12-12 Episode.m4a</guid>
+<itunes:duration>22:38</itunes:duration>
+<itunes:image href="https://hroutman.github.io/tutor-shoulder-podcast/cover.png"/>
+<description>Weekly Shoulder Literature - December 12, 2026
+Thirteen papers added to PubMed from December 5 to December 12, 2026. Ten are from the tracked journals. Three AI and predictive analytics papers come from other journals and are grouped at the end.
+ Journal of Shoulder and Elbow Surgery
+Does Concomitant Rotator Interval Release Improve Outcomes After Arthroscopic Rotator Cuff Repair? A Prospective Randomized Controlled Trial
+Castricini R and Familiari F - Villa Verde Hospital, Fermo, Italy
+Randomized trial of 90 patients with isolated full-thickness supraspinatus tears: adding a prophylactic rotator interval release to arthroscopic repair did not change external rotation, other motion, ASES, Constant, or pain at 12 months.
+https://pubmed.ncbi.nlm.nih.gov/43172538/
+Clinical Outcomes of Superior Subscapularis Repair Using the Equinoxe Lateralized Reverse Total Shoulder Arthroplasty System: A Retrospective Comparative Study
+Kim YS and Yoo JC - Samsung Medical Center, Sungkyunkwan University, Seoul, South Korea
+Retrospective comparison of 131 reverse arthroplasties with no subscapularis repair, conventional repair, or superior repair: no significant between-group differences in pain, function, strength, or motion at 1 year after correction for multiple testing; the authors note this does not establish equivalence.
+https://pubmed.ncbi.nlm.nih.gov/43154382/
+Antimicrobial Effects of Blue Light Therapy Against Cutibacterium acnes: Does Treatment Effect Differ Across C. acnes subtypes?
+Cotter EJ and Cotter LM - University of Wisconsin School of Medicine and Public Health, Madison, WI
+Basic science study of 21 C. acnes isolates from the anterior shoulder of 20 healthy men: a single 75 J/cm2 blue light exposure cut bacterial burden by 97.8% versus control, with every subtype responding but some more than others.
+https://pubmed.ncbi.nlm.nih.gov/43154381/
+Tear Progression of Symptomatic Rotator Cuff Tear: A Prospective Study with a Mean 5-Year Follow-up
+Yamamoto N and Itoi E - Tohoku University School of Medicine, Sendai, Japan
+Prospective MRI follow-up of 76 nonoperatively treated symptomatic cuff tears for a mean 63 months: 64% progressed by 5 mm or more, progression began at a mean 37 months, and pain increased in about half of those that progressed.
+https://pubmed.ncbi.nlm.nih.gov/43148697/
+Preoperative deltoid fatty infiltration is associated with patient-reported outcomes after total shoulder arthroplasty
+Sliepka JM and Feeley BT - University of California San Francisco, San Francisco, CA
+Retrospective cohort of 84 anatomic total shoulders with preoperative MRI: each Goutallier grade of deltoid fatty infiltration was associated with a lower ASES score at 1 year, 2 years, and final follow-up, while cuff fatty infiltration and supraspinatus volume were not.
+https://pubmed.ncbi.nlm.nih.gov/43143242/
+Medial cuff failure after patch-augmented rotator cuff repair: Can we expect the effect of a biologic tuberoplasty?
+Rhee SM and Rhee YG - Myongji Hospital, Goyang</description>
+<enclosure url="https://hroutman.github.io/tutor-shoulder-podcast/2026-12-12%20Episode.m4a" length="5666199" type="audio/x-m4a"/>
+</item>
+</channel>
+</rss>
